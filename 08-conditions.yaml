@@ -7,3 +7,10 @@
     ansible.builtin.debug:
       msg: "the number {{ number }} is less than 50"
     when: number<50
+
+  - name: gathering facts
+    hosts: local
+    tasks:
+    - name: facts
+      ansible.builtin.debug:
+        msg: "{{ ansible_facts }}"
