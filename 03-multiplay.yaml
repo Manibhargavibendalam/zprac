@@ -2,20 +2,20 @@
   hosts: local
   become: yes
   tasks:
-  - name: task-01,play-01
+  - name: task-01 and play-01
     ansible.builtin.debug:
-    msg: "hello from task-01,play-01"
-  - name: task-02,play-02
+    msg: "hello from task-01 and play-01"
+  - name: task-02 and play-02
     ansible.builtin.debug:
-    msg: "hello from task-02,play-01"
+    msg: "hello from task-02 and play-01"
 
 - name: play-02
   hosts: local
   become: yes
   tasks:
-  - name: task-01,play-02
+  - name: task-01 and play-02
     ansible.builtin.debug:
-    msg: "hello from task-01,play-02"
-  - name: task-02,play-02
+    msg: "hello from task-01 and play-02"
+  - name: task-02 and play-02
     ansible.builtin.debug:
-    msg: "hello from task-02,play-02"
+    msg: "hello from task-02 and play-02"
