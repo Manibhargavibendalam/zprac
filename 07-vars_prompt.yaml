@@ -1,12 +1,12 @@
 - name: variables from prompt
   hosts: local
-  connection: yes
+  # connection: yes
   vars_prompt:
   - name: username
     prompt: what is your name?
     private: false
   - name: password
-    prompt: Enter the password
+    prompt: Enter the password?
     private: true
   tasks:
   - name: print credentials
