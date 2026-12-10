@@ -1,0 +1,10 @@
+- name: variables
+  hosts: local
+  connection: local
+  vars:
+    course: ansible
+    duration: 10hrs
+  tasks:
+  - name: print the variables
+    ansible.builtin.debug:
+      msg: "Course name is : {{ course }},Duration is: {{ duration }}"
