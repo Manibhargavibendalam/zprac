@@ -8,10 +8,21 @@
 #       msg: "the number {{ number }} is less than 50"
 #     when: number<50
 
-  - name: gathering facts
-    hosts: local
-    connection: local
-    tasks:
-    - name: facts
-      ansible.builtin.debug:
-        msg: "{{ ansible_facts }}"
+  # - name: gathering facts
+  #   hosts: local
+  #   connection: local
+  #   tasks:
+  #   - name: facts
+  #     ansible.builtin.debug:
+  #       msg: "{{ ansible_facts }}"
+
+# //facts
+
+- name: fetching from facts
+  hosts: local
+  connection: local
+  tasks:
+  - name: from facts
+    ansible.builtin.debug:
+      msg: "hi from redhat"
+    when: ansible_os_family == "RedHat"
