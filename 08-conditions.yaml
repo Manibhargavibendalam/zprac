@@ -1,0 +1,9 @@
+- name: conditions
+  hosts: local
+  vars:
+    number: 12
+  tasks:
+  - name: check whether the number is less than 10 or not
+    ansible.builtin.debug:
+      msg: "the number {{ number }} is less than 50"
+    when: number<50
