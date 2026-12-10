@@ -18,11 +18,26 @@
 
 # //facts
 
-- name: fetching from facts
+# - name: fetching from facts
+#   hosts: local
+#   connection: local
+#   tasks:
+#   - name: from facts
+#     ansible.builtin.debug:
+#       msg: "hi from redhat"
+#     when: ansible_os_family == "RedHat"
+
+# loops
+
+- name: install packages
   hosts: local
   connection: local
   tasks:
-  - name: from facts
-    ansible.builtin.debug:
-      msg: "hi from redhat"
-    when: ansible_os_family == "RedHat"
+  - name: print names
+    ansible.builtin.package:
+      name: "{{ item }}"
+      state: latest
+      loop:
+      - nginx
+      - mysql
+
