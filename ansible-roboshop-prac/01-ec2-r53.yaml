@@ -9,6 +9,9 @@
     domain_name: "manibhargavi2225.online"
     instances:
     - mongodb
+    - redis
+    - mysql
+    - rabbitmq
 
 
   tasks:
