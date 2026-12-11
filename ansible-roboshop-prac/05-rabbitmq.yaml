@@ -17,4 +17,4 @@
     ansible.builtin.command: rabbitmqctl add_user roboshop roboshop123
 
   - name: set permission
-    ansible.builtin.command: rabbitmqctl set_permissions -p / roboshop "
+    ansible.builtin.command: rabbitmqctl set_permissions -p / roboshop ".*" ".*" ".*"
