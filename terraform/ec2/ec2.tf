@@ -1,4 +1,4 @@
-resource "ec2_instance" "terraform"{
+resource "aws_instance" "terraform"{
     ami = "ami-0055977a6e828a4f4"
     instance_type= "t3.micro"
 
